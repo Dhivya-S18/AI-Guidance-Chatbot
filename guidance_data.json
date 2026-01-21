@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "intent": "internship",
+      "text": "how to get internship internship opportunities apply for internship",
+      "response": "Apply via Internshala, LinkedIn, company websites. Build 2–3 strong projects."
+    },
+    {
+      "intent": "placement",
+      "text": "placement preparation campus placement tips",
+      "response": "Focus on DSA, core subjects, mock interviews, and communication skills."
+    },
+    {
+      "intent": "resume",
+      "text": "how to build resume resume tips",
+      "response": "Keep resume to one page. Highlight skills, projects, and internships."
+    },
+    {
+      "intent": "skills",
+      "text": "skills required for job skills to learn",
+      "response": "Learn Python/Java, DSA, databases, and problem-solving."
+    },
+    {
+      "intent": "interview",
+      "text": "interview preparation tips",
+      "response": "Practice coding daily, revise basics, and prepare HR questions."
+    }
+  ]
+}
